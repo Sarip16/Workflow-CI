@@ -27,7 +27,7 @@ jobs:
     - name: Train Model & Save Local
       run: |
         cd MLProject
-        python modelling.py
+        mlflow run . --env-manager=local
 
     - name: Syarat Advance 1 - Upload Artifact ke GitHub
       uses: actions/upload-artifact@v4
